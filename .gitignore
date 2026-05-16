@@ -6,6 +6,7 @@
 
 # Unignore all dirs
 !*/
+!LICENSE
 
 CMakeLists.txt.user
 CMakeLists_modified.txt
@@ -84,8 +85,8 @@ LBA_Stats.txt
 LocalMapTimeStats.txt
 TrackLocalMapStats.txt
 TrackingTimeStats.txt
-time*
-Time*
+/time*
+/Time*
 Table_Euroc
 Table_TUMVI_rooms/
 *.pyc

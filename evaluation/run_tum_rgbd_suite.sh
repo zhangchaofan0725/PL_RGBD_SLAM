@@ -120,6 +120,14 @@ if [[ ! -d "${DATASET_ROOT}" ]]; then
 fi
 
 if [[ ! -f "${VOCAB_PATH}" ]]; then
+  VOCAB_TARBALL="${REPO_ROOT}/Vocabulary/ORBvoc.txt.tar.gz"
+  if [[ -f "${VOCAB_TARBALL}" ]]; then
+    echo "[BENCH] Extracting vocabulary from ${VOCAB_TARBALL}"
+    tar -xf "${VOCAB_TARBALL}" -C "${REPO_ROOT}/Vocabulary"
+  fi
+fi
+
+if [[ ! -f "${VOCAB_PATH}" ]]; then
   echo "Missing vocabulary: ${VOCAB_PATH}" >&2
   exit 3
 fi
